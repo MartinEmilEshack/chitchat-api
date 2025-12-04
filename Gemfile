@@ -20,7 +20,7 @@ gem "kredis"
 gem "kicks"
 gem "bunny"
 gem "connection_pool", "~> 2.4", ">= 2.4.1"
-gem "dotenv-rails", "~> 3.1", ">= 3.1.8"
+gem "dotenv-rails", "~> 3.2"
 gem "jsonapi-serializer"
 # gem 'active_model_serializers', '~> 0.10.2'
 
