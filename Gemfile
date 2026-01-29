@@ -36,7 +36,7 @@ gem "bootsnap", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
 
-gem "elasticsearch", "~> 8.8"
+gem "elasticsearch", "~> 8.19"
 gem "elasticsearch-model", "~> 8.0", ">= 8.0.1"
 gem "elasticsearch-persistence", "~> 8.0", ">= 8.0.1"
 gem "elasticsearch-rails", "~> 8.0", ">= 8.0.1"
